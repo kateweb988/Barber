@@ -1546,7 +1546,7 @@ input:-moz-placeholder, textarea:-moz-placeholder {
 }
 .contacts__top {
   justify-content: space-between;
-  margin-bottom: 333px;
+  margin-bottom: 40px !important;
 }
 .contacts__title {
   font-size: 16px;
